@@ -74,8 +74,8 @@ I am building on that foundation by developing practical skills in Excel, financ
 ## Contact & Connect
 
 - **GitHub:** [github.com/himanshi-1626](https://github.com/himanshi-1626)
-- **LinkedIn:** [Add your LinkedIn profile URL]
-- **Email:** [Add a professional contact email]
+- **LinkedIn:** [LinkedIn profile](https://www.linkedin.com/in/himanshi-k-6b9634328?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- **Email:** [Email me](mailto:Himanshi9t@gmail.com)
 
 ---
 
