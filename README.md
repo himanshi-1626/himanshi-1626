@@ -1,127 +1,172 @@
-<h1 align="center">HIMANSHI KASHYAP</h1>
+<div align="center">
 
-<p align="center">
-  <strong>HR &amp; FINANCE PROFESSIONAL&nbsp; | &nbsp;BUSINESS OPERATIONS</strong><br>
-  <em>Bringing people, processes and numbers into clearer focus.</em>
-</p>
+<h1>HIMANSHI KASHYAP</h1>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PEOPLE-HR-192A43?style=flat-square" alt="People and HR">
-  <img src="https://img.shields.io/badge/PROCESS-OPERATIONS-C9A96E?style=flat-square" alt="Process and operations">
-  <img src="https://img.shields.io/badge/PRECISION-FINANCE-8F83B8?style=flat-square" alt="Precision and finance">
-</p>
+### Welcome — a people-first perspective with a finance-minded eye for detail.
 
----
+**HR &nbsp;|&nbsp; FINANCE &nbsp;|&nbsp; ACCOUNTING &nbsp;|&nbsp; BUSINESS OPERATIONS**
 
-### 01 &nbsp; / &nbsp; PROFESSIONAL STORY
+*Bringing people, processes and numbers into clearer focus.*
 
-I am a BBA graduate building a career at the intersection of **people, finance and business operations**. My internship exposure across HR and finance has introduced me to recruitment, HR operations, accounts receivable, invoicing, billing review and financial documentation.
+[![Profile views](https://komarev.com/ghpvc/?username=himanshi-1626&style=flat-square&color=8f83b8&label=PROFILE+VIEWS)](https://github.com/himanshi-1626)
 
-I am interested in work that calls for thoughtful coordination, reliable processes and attention to detail. I’m now developing my capabilities across **Human Resources, Finance, Accounting and Business Operations**, with a particular interest in using data and digital tools to make everyday work clearer and more effective.
+</div>
 
 ---
 
-### 02 &nbsp; / &nbsp; AREAS OF EXPERTISE
+<div align="center">
 
-**HUMAN RESOURCES**
+## ABOUT ME
 
-![Recruitment](https://img.shields.io/badge/Recruitment-192A43?style=flat-square)
-![Talent Acquisition](https://img.shields.io/badge/Talent%20Acquisition-192A43?style=flat-square)
-![HR Operations](https://img.shields.io/badge/HR%20Operations-192A43?style=flat-square)
-![Employee Coordination](https://img.shields.io/badge/Employee%20Coordination-192A43?style=flat-square)
+</div>
 
-**FINANCE &amp; ACCOUNTING**
+I’m a **BBA graduate** building a professional path across human resources, finance, accounting and business operations. My internship exposure has introduced me to HR activities, recruitment and talent acquisition, alongside accounts receivable, invoicing, billing review and financial documentation.
 
-![Accounts Receivable](https://img.shields.io/badge/Accounts%20Receivable-8F83B8?style=flat-square)
-![Invoicing](https://img.shields.io/badge/Invoicing-8F83B8?style=flat-square)
-![Billing Review](https://img.shields.io/badge/Billing%20Review-8F83B8?style=flat-square)
-![Financial Documentation](https://img.shields.io/badge/Financial%20Documentation-8F83B8?style=flat-square)
-![Accounting](https://img.shields.io/badge/Accounting-8F83B8?style=flat-square)
+I value careful coordination, clear records and dependable processes. I’m interested in how thoughtful people practices and sound financial operations support stronger organizations, and I’m working to deepen my analytical and digital toolkit along the way.
 
-*These areas reflect my professional exposure and career interests.*
+**Career direction** &nbsp; People operations · Finance and accounting · Business operations · Business analytics
 
 ---
 
-### 03 &nbsp; / &nbsp; PROFESSIONAL TOOLKIT
+<div align="center">
 
-Tools aligned with my work and learning interests—not a claim of certification or advanced proficiency.
+## PROFESSIONAL EXPERTISE
 
-[![Microsoft Excel](https://img.shields.io/badge/Microsoft-Excel-1F6E43?style=flat-square)](https://www.microsoft.com/microsoft-365/excel)
-[![Microsoft Word](https://img.shields.io/badge/Microsoft-Word-2457A6?style=flat-square)](https://www.microsoft.com/microsoft-365/word)
-[![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft-PowerPoint-C6532B?style=flat-square)](https://www.microsoft.com/microsoft-365/powerpoint)
-[![Power BI](https://img.shields.io/badge/Exploring-Power%20BI-C9A227?style=flat-square)](https://powerbi.microsoft.com/)
-![Google Sheets](https://img.shields.io/badge/Relevant%20tool-Google%20Sheets-438B55?style=flat-square)
-![Microsoft Outlook](https://img.shields.io/badge/Relevant%20tool-Outlook-4267A9?style=flat-square)
+*Areas of internship exposure and professional interest*
 
----
+![Human Resources](https://img.shields.io/badge/People-Human%20Resources-192A43?style=for-the-badge)
+![Recruitment](https://img.shields.io/badge/Talent-Recruitment-344C6E?style=for-the-badge)
+![Talent Acquisition](https://img.shields.io/badge/Acquisition-Talent-586D8C?style=for-the-badge)
+![HR Operations](https://img.shields.io/badge/Operations-HR-756C9C?style=for-the-badge)
+![Accounts Receivable](https://img.shields.io/badge/Finance-Accounts%20Receivable-4C7A69?style=for-the-badge)
+![Invoicing](https://img.shields.io/badge/Process-Invoicing-628B77?style=for-the-badge)
+![Billing Review](https://img.shields.io/badge/Review-Billing-849B79?style=for-the-badge)
+![Accounting](https://img.shields.io/badge/Finance-Accounting-9A8B61?style=for-the-badge)
+![Financial Documentation](https://img.shields.io/badge/Records-Financial%20Documentation-A88A55?style=for-the-badge)
+![Business Operations](https://img.shields.io/badge/Business-Operations-C09B61?style=for-the-badge)
 
-### 04 &nbsp; / &nbsp; EXPERIENCE HIGHLIGHTS
-
-| EXPERIENCE | EXPOSURE |
-|:--|:--|
-| **HR Internship** | Recruitment · HR Operations · Employee Coordination |
-| **Finance Internship** | Accounts Receivable · Invoicing · Billing Review · Financial Documentation |
-
-*Internship exposure is presented at a high level; organization names and dates can be added when available.*
+</div>
 
 ---
 
-### 05 &nbsp; / &nbsp; SELECTED PORTFOLIO
+<div align="center">
 
-*The concepts below are **planned projects**, not completed work.*
+## PROFESSIONAL SKILL STACK
 
-> **Recruitment Process Analysis** &nbsp; `PLANNED`  
-> A structured view of recruitment stages and process measures.
+*Tools, business domains and areas I’m developing; badges are not certifications.*
 
-> **Accounts Receivable Management** &nbsp; `PLANNED`  
-> An organized approach to tracking receivables and payment status.
+![Microsoft Excel](https://img.shields.io/badge/Microsoft-Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Microsoft Word](https://img.shields.io/badge/Microsoft-Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white)
+![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft-PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
+![Accounting](https://img.shields.io/badge/Business-Accounting-354D68?style=for-the-badge)
+![Finance](https://img.shields.io/badge/Business-Finance-416A62?style=for-the-badge)
+![HR Management](https://img.shields.io/badge/People-HR%20Management-675B88?style=for-the-badge)
+![Recruitment](https://img.shields.io/badge/People-Recruitment-766397?style=for-the-badge)
+![Talent Acquisition](https://img.shields.io/badge/People-Talent%20Acquisition-8975A6?style=for-the-badge)
+![Accounts Receivable](https://img.shields.io/badge/Finance-Accounts%20Receivable-4F806D?style=for-the-badge)
+![Billing and Invoicing](https://img.shields.io/badge/Finance-Billing%20%26%20Invoicing-638F79?style=for-the-badge)
+![Financial Analysis](https://img.shields.io/badge/Analysis-Financial%20Analysis-9B8252?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Learning-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=222222)
+![Business Analytics](https://img.shields.io/badge/Analysis-Business%20Analytics-5D6D8E?style=for-the-badge)
 
-> **Invoice Tracking System** &nbsp; `PLANNED`  
-> A clear register for invoice details, review status and follow-up.
-
-> **HR Dashboard** &nbsp; `PLANNED`  
-> A dashboard concept for presenting selected HR information.
-
-> **Financial Reporting** &nbsp; `PLANNED`  
-> A reporting concept for organizing financial information for review.
-
----
-
-### 06 &nbsp; / &nbsp; CURRENTLY EXPLORING
-
-`ADVANCED EXCEL` &nbsp; `HR ANALYTICS` &nbsp; `FINANCIAL ANALYSIS`  
-`POWER BI` &nbsp; `BUSINESS INTELLIGENCE`
-
-Building practical capability in analysis, reporting and the tools that support informed business decisions.
+</div>
 
 ---
 
-### 07 &nbsp; / &nbsp; PROFESSIONAL GROWTH
+<div align="center">
 
-**IN PROGRESS** — Strengthening Excel, analytical and reporting capabilities.  
-**NEXT** — Develop practical HR analytics and financial analysis projects.  
-**DIRECTION** — Grow into roles that connect people operations, finance and business performance.
+## CURRENTLY LEARNING
 
----
+`ADVANCED EXCEL` &nbsp; `POWER BI` &nbsp; `HR ANALYTICS`  
+`FINANCIAL ANALYSIS` &nbsp; `BUSINESS INTELLIGENCE`
 
-### 08 &nbsp; / &nbsp; GITHUB ACTIVITY
+</div>
 
-For an authentic view of my contribution history, please refer to the **native contributions graph on my GitHub profile**. GitHub displays it separately from this README; no estimated statistics or generated activity figures are included here.
-
-[View my GitHub profile](https://github.com/himanshi-1626)
+Developing practical skills in analysis, reporting and the tools that help turn business information into clearer decisions.
 
 ---
 
-### 09 &nbsp; / &nbsp; LET’S CONNECT
+<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-192A43?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin-id/)
-[![Email](https://img.shields.io/badge/Email-Say%20hello-C9A96E?style=flat-square&logo=gmail&logoColor=white)](mailto:your.email@example.com)
-[![GitHub](https://img.shields.io/badge/GitHub-View%20profile-8F83B8?style=flat-square&logo=github&logoColor=white)](https://github.com/himanshi-1626)
+## MY PROJECT PORTFOLIO
 
-*Replace the LinkedIn and email placeholders with your own details before publishing.*
+*Planned concepts — not yet completed or published.*
+
+</div>
+
+| PROJECT CONCEPT | STATUS | FOCUS |
+|:--|:--:|:--|
+| **HR Recruitment Dashboard** | `PLANNED` | A proposed view of recruitment stages and selected hiring measures. |
+| **Employee Management System** | `PLANNED` | A concept for organizing employee information and HR processes. |
+| **Accounts Receivable Tracker** | `PLANNED` | A structured way to follow receivables and payment status. |
+| **Invoice Management System** | `PLANNED` | A proposed invoice register with review and follow-up status. |
+| **Financial Reporting Dashboard** | `PLANNED` | A reporting concept for presenting financial information clearly. |
 
 ---
 
-<p align="center">
-  <strong>Driven by Curiosity. Defined by Growth. Focused on Excellence.</strong>
-</p>
+<div align="center">
+
+## GITHUB STATISTICS
+
+*Live cards below are generated from public GitHub activity. Language statistics are omitted until public repositories contain language data.*
+
+<a href="https://github.com/himanshi-1626">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=himanshi-1626&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9A96E&icon_color=8F83B8&text_color=E6EAF0&rank_icon=github" alt="GitHub statistics for Himanshi Kashyap">
+</a>
+
+<a href="https://github.com/himanshi-1626">
+  <img height="165" src="https://streak-stats.demolab.com?user=himanshi-1626&theme=transparent&hide_border=true&background=0D1117&ring=C9A96E&fire=8F83B8&currStreakLabel=E6EAF0&sideLabels=E6EAF0&dates=9AA4B2" alt="GitHub contribution streak for Himanshi Kashyap">
+</a>
+
+### Contribution activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=himanshi-1626&bg_color=0d1117&color=e6eaf0&line=8f83b8&point=c9a96e&area=true&hide_border=true" alt="GitHub contribution activity graph for Himanshi Kashyap">
+
+*No language breakdown or trophy cards are shown: there are no public language-coded repositories or verified profile trophies to represent yet. These can be added when supported by actual repository activity and achievements.*
+
+</div>
+
+---
+
+<div align="center">
+
+## PROFESSIONAL QUOTE
+
+> *“Growth is built one thoughtful step at a time; excellence is the care we bring to each one.”*
+
+</div>
+
+---
+
+<div align="center">
+
+## CAREER GOALS
+
+**01** &nbsp; Develop deeper professional expertise across HR and Finance.  
+**02** &nbsp; Strengthen technical, analytical and business intelligence skills.  
+**03** &nbsp; Build practical projects that demonstrate business problem-solving.  
+**04** &nbsp; Keep learning and grow into opportunities that create lasting value.
+
+</div>
+
+---
+
+<div align="center">
+
+## LET’S CONNECT
+
+<a href="https://www.linkedin.com/in/your-linkedin-id/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
+<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Say%20hello-BB567A?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"></a>
+<a href="https://github.com/himanshi-1626"><img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-8F83B8?style=for-the-badge&logo=github&logoColor=white" alt="Visit GitHub profile"></a>
+
+</div>
+
+*Replace the LinkedIn and email placeholders with your preferred contact details before sharing.*
+
+---
+
+<div align="center">
+
+**Learning Continuously&nbsp; | &nbsp;Growing Professionally&nbsp; | &nbsp;Creating Value**
+
+</div>
