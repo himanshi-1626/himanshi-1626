@@ -1,31 +1,82 @@
-# Hi, I'm Himanshi 👋
+<div align="center">
 
-**Aspiring Data Analyst | Learning Excel, SQL, Python, and Power BI**
+# Himanshi
 
-I'm building practical skills in data analytics and sharing my progress through beginner-friendly portfolio projects. I enjoy turning raw data into clear insights and visual stories.
+### BBA Graduate | HR, Finance & Business Operations
 
-## What I'm learning
+*Building a thoughtful career at the intersection of people, process, and financial operations.*
 
-- **Excel:** cleaning data, formulas, PivotTables, and charts
-- **SQL:** querying, filtering, joins, and aggregations
-- **Python:** analysis with pandas and visualization with matplotlib
-- **Power BI:** data modeling, DAX fundamentals, and interactive dashboards
+[![Excel](https://img.shields.io/badge/Microsoft_Excel-developing-217346?style=flat-square&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
+[![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-professional_tools-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white)](https://www.microsoft.com/microsoft-365)
+[![GitHub](https://img.shields.io/badge/GitHub-portfolio-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/himanshi-1626)
 
-## Portfolio roadmap
+</div>
 
-I'm working toward projects that show the full analytics process—from asking a question and preparing data to explaining findings:
+---
 
-1. **Retail sales analysis** — Excel cleaning, KPIs, PivotTables, and a short insight summary
-2. **SQL business questions** — queries for sales trends, top products, and customer behavior
-3. **Python exploratory analysis** — a reproducible notebook with charts and documented findings
-4. **Power BI dashboard** — a data model, key measures, and an interactive report
+## About Me
 
-> Projects will be linked here as I complete and document them.
+I am a **BBA graduate** with internship exposure across **Human Resources and Finance**. I have supported business activities involving recruitment, accounts receivable, invoicing, billing review, and financial documentation. These experiences strengthened my interest in the coordination and attention to detail that help people-focused and finance teams operate effectively.
 
-## How I work
+I am building on that foundation by developing practical skills in Excel, financial analysis, HR management, and data analytics. I value clear communication, organized processes, and continuous learning.
 
-I value clear questions, careful data checks, reproducible analysis, and explanations that make results useful to others. I'm documenting what I learn and improving each project as I go.
+## Career Focus
 
-## Connect
+- **Human Resources:** recruitment, talent acquisition, and HR operations
+- **Finance & Accounting:** accounts receivable, invoicing, billing review, and documentation
+- **Business Operations:** accurate records, organized workflows, and cross-functional support
 
-- GitHub: [@himanshi-1626](https://github.com/himanshi-1626)
+## Professional Skills
+
+| Area | Experience and interests |
+| --- | --- |
+| Recruitment | Recruitment activity support and talent acquisition processes |
+| Accounts receivable | AR process exposure and related documentation |
+| Invoicing & billing | Invoice handling and billing review exposure |
+| Financial documentation | Organized business and finance records |
+| Business operations | Administrative coordination and process support |
+
+## Technical Skills
+
+- **Microsoft Excel:** developing skills in spreadsheet organization, formulas, and analysis
+- **Microsoft Office:** familiar with productivity tools for business communication and documentation
+- **Business tools:** add specific systems or platforms here as experience grows — **[add tools]**
+
+## Currently Learning
+
+- Advanced Excel and practical financial analysis
+- HR management and HR analytics
+- Data analytics for business decision-making
+
+## Featured Projects
+
+*This section is ready for portfolio work. Project links and results will be added after the work is completed and documented.*
+
+### HR Projects
+
+- **Recruitment workflow analysis** — [Add project link when available]. Document a recruitment process, define appropriate measures, and summarize findings using sample or appropriately anonymized data.
+- **HR analytics project** — [Add project link when available]. Explore a clearly defined HR question and present the method, findings, and limitations.
+
+### Finance & Accounting Projects
+
+- **Accounts receivable tracker** — [Add project link when available]. Build a sample tracker to organize invoice status and outstanding balances; use fictional or anonymized data.
+- **Billing review analysis** — [Add project link when available]. Demonstrate a structured review of sample billing records and document any checks or patterns.
+
+> These are portfolio project ideas, not completed work. Project descriptions will be updated to reflect the actual scope and findings.
+
+## Professional Goals
+
+- Strengthen my capabilities in HR, finance, and business operations.
+- Develop confident, practical skills in Excel, financial analysis, and HR analytics.
+- Build a portfolio of clearly documented projects using sample or anonymized data.
+- Continue learning and contribute thoughtfully in a professional team environment.
+
+## Contact & Connect
+
+- **GitHub:** [github.com/himanshi-1626](https://github.com/himanshi-1626)
+- **LinkedIn:** [Add your LinkedIn profile URL]
+- **Email:** [Add a professional contact email]
+
+---
+
+<sub>Always learning, building practical skills, and documenting the work along the way.</sub>
