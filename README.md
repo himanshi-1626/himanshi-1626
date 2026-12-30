@@ -108,7 +108,7 @@ Developing practical skills in analysis, reporting and the tools that help turn 
 
 ## GITHUB STATISTICS
 
-*Live cards below are generated from public GitHub activity. Language statistics are omitted until public repositories contain language data.*
+*Live cards below are generated from public GitHub activity. Language statistics are omitted because current public repositories contain no language data.*
 
 <a href="https://github.com/himanshi-1626">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=himanshi-1626&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9A96E&icon_color=8F83B8&text_color=E6EAF0&rank_icon=github" alt="GitHub statistics for Himanshi Kashyap">
@@ -122,7 +122,7 @@ Developing practical skills in analysis, reporting and the tools that help turn 
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=himanshi-1626&bg_color=0d1117&color=e6eaf0&line=8f83b8&point=c9a96e&area=true&hide_border=true" alt="GitHub contribution activity graph for Himanshi Kashyap">
 
-*No language breakdown or trophy cards are shown: there are no public language-coded repositories or verified profile trophies to represent yet. These can be added when supported by actual repository activity and achievements.*
+*Language breakdowns are omitted because no public repositories currently contain language data. Trophy cards are left out to avoid suggesting unverified achievements.*
 
 </div>
 
