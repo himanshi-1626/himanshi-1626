@@ -1,82 +1,93 @@
-<div align="center">
+Act as a world-class personal branding designer and GitHub README architect.
 
-# Himanshi
+Create a unique, luxury-inspired, executive-style GitHub profile README for HIMANSHI KASHYAP.
 
-### BBA Graduate | HR, Finance & Business Operations
+I do NOT want a typical student profile or a copied developer template.
 
-*Building a thoughtful career at the intersection of people, process, and financial operations.*
+I want a distinctive personal portfolio that looks like a premium corporate professional’s digital identity.
 
-[![Excel](https://img.shields.io/badge/Microsoft_Excel-developing-217346?style=flat-square&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
-[![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-professional_tools-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white)](https://www.microsoft.com/microsoft-365)
-[![GitHub](https://img.shields.io/badge/GitHub-portfolio-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/himanshi-1626)
+MY PROFESSIONAL BACKGROUND:
 
-</div>
+* BBA Graduate
+* HR and Finance internship exposure
+* Experience exposure in Recruitment, HR Operations, Accounts Receivable, Invoicing, Billing Review and Financial Documentation.
+* Career interests in Human Resources, Finance, Accounting and Business Operations.
 
----
+MY DESIGN CONCEPT:
 
-## About Me
+Theme: Modern Executive Portfolio
+Colour palette: Deep navy, white, soft lavender and subtle gold.
+Visual style: Minimal luxury, editorial typography, elegant layouts and sophisticated visual hierarchy.
 
-I am a **BBA graduate** with internship exposure across **Human Resources and Finance**. I have supported business activities involving recruitment, accounts receivable, invoicing, billing review, and financial documentation. These experiences strengthened my interest in the coordination and attention to detail that help people-focused and finance teams operate effectively.
+CREATE THE FOLLOWING:
 
-I am building on that foundation by developing practical skills in Excel, financial analysis, HR management, and data analytics. I value clear communication, organized processes, and continuous learning.
+01 — SIGNATURE INTRODUCTION
+A striking personal introduction featuring:
+HIMANSHI KASHYAP
+HR & FINANCE PROFESSIONAL | BUSINESS OPERATIONS
 
-## Career Focus
+Include an original, elegant professional tagline.
 
-- **Human Resources:** recruitment, talent acquisition, and HR operations
-- **Finance & Accounting:** accounts receivable, invoicing, billing review, and documentation
-- **Business Operations:** accurate records, organized workflows, and cross-functional support
+02 — MY PROFESSIONAL STORY
+Write a polished personal introduction covering my BBA background, HR and Finance exposure, professional interests and career direction.
 
-## Professional Skills
+03 — AREAS OF EXPERTISE
+Display elegant skill badges in two categories:
 
-| Area | Experience and interests |
-| --- | --- |
-| Recruitment | Recruitment activity support and talent acquisition processes |
-| Accounts receivable | AR process exposure and related documentation |
-| Invoicing & billing | Invoice handling and billing review exposure |
-| Financial documentation | Organized business and finance records |
-| Business operations | Administrative coordination and process support |
+HUMAN RESOURCES:
+Recruitment, Talent Acquisition, HR Operations, Employee Coordination.
 
-## Technical Skills
+FINANCE & ACCOUNTING:
+Accounts Receivable, Invoicing, Billing Review, Financial Documentation, Accounting.
 
-- **Microsoft Excel:** developing skills in spreadsheet organization, formulas, and analysis
-- **Microsoft Office:** familiar with productivity tools for business communication and documentation
-- **Business tools:** add specific systems or platforms here as experience grows — **[add tools]**
+04 — MY PROFESSIONAL TOOLKIT
+Create beautiful, consistent badges for Microsoft Excel, Word, PowerPoint, Power BI and other relevant tools.
 
-## Currently Learning
+05 — EXPERIENCE HIGHLIGHTS
+Present my HR and Finance internship exposure in an elegant timeline-style layout. Do not invent responsibilities.
 
-- Advanced Excel and practical financial analysis
-- HR management and HR analytics
-- Data analytics for business decision-making
+06 — SELECTED PORTFOLIO
+Create premium project showcase cards for:
 
-## Featured Projects
+* Recruitment Process Analysis
+* Accounts Receivable Management
+* Invoice Tracking System
+* HR Dashboard
+* Financial Reporting
 
-*This section is ready for portfolio work. Project links and results will be added after the work is completed and documented.*
+Mark projects as planned until completed.
 
-### HR Projects
+07 — CURRENTLY EXPLORING
+Advanced Excel, HR Analytics, Financial Analysis, Power BI and Business Intelligence.
 
-- **Recruitment workflow analysis** — [Add project link when available]. Document a recruitment process, define appropriate measures, and summarize findings using sample or appropriately anonymized data.
-- **HR analytics project** — [Add project link when available]. Explore a clearly defined HR question and present the method, findings, and limitations.
+08 — PROFESSIONAL GROWTH
+Create an attractive section for learning milestones and future goals.
 
-### Finance & Accounting Projects
+09 — GITHUB ACTIVITY
+Include authentic contribution graph and GitHub statistics only where supported.
 
-- **Accounts receivable tracker** — [Add project link when available]. Build a sample tracker to organize invoice status and outstanding balances; use fictional or anonymized data.
-- **Billing review analysis** — [Add project link when available]. Demonstrate a structured review of sample billing records and document any checks or patterns.
+10 — LET’S CONNECT
+Create sophisticated clickable LinkedIn, Email and GitHub buttons.
 
-> These are portfolio project ideas, not completed work. Project descriptions will be updated to reflect the actual scope and findings.
+11 — SIGNATURE FOOTER
+End with:
+“Driven by Curiosity. Defined by Growth. Focused on Excellence.”
 
-## Professional Goals
+DESIGN INSTRUCTIONS:
 
-- Strengthen my capabilities in HR, finance, and business operations.
-- Develop confident, practical skills in Excel, financial analysis, and HR analytics.
-- Build a portfolio of clearly documented projects using sample or anonymized data.
-- Continue learning and contribute thoughtfully in a professional team environment.
+* Make the layout visually distinctive.
+* Use custom HTML tables where GitHub supports them.
+* Add elegant section dividers.
+* Use subtle icons and professional badges.
+* Avoid excessive emojis.
+* Create a premium editorial layout.
+* Make the design responsive and readable on mobile.
+* Do not use fake achievements or statistics.
+* Do not invent qualifications or certifications.
+* Use placeholders for personal links and email.
 
-## Contact & Connect
-
-- **GitHub:** [github.com/himanshi-1626](https://github.com/himanshi-1626)
-- **LinkedIn:** [LinkedIn profile](https://www.linkedin.com/in/himanshi-k-6b9634328?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-- **Email:** [Email me](mailto:Himanshi9t@gmail.com)
-
----
-
-<sub>Always learning, building practical skills, and documenting the work along the way.</sub>
+DELIVERABLE:
+One complete, ready-to-publish README.md file.
+Include all sections in a consistent design.
+Do not provide a basic template or separate drafts.
+First show the complete code, then guide me through publishing it.
